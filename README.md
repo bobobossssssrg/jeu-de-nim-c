@@ -160,3 +160,4 @@ Quelques idées pour améliorer le projet :
 # 📜 Licence
 
 Projet libre pour apprendre la programmation en **langage C** et découvrir la logique du **jeu de Nim**.
+Par Boran SEZER.
